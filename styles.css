@@ -64,6 +64,17 @@ p {
   overflow-wrap: anywhere;
 }
 
+.academic-home .profile-portrait {
+  display: block;
+  width: 100%;
+  max-width: 12rem;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 55%;
+  margin-inline: auto;
+  border-radius: 0.25rem;
+}
+
 .academic-home .profile-details h2 {
   margin: 1.25rem 0 0.35rem;
   padding: 0;
