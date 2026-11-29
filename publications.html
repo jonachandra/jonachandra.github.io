@@ -87,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Jonathan Chandra</span>
+    <span class="navbar-title">Home</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -97,16 +97,8 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./research.html"> 
 <span class="menu-text">Research</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="./publications.html" aria-current="page"> 
-<span class="menu-text">Publications</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./teaching.html"> 
@@ -115,10 +107,6 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="./students.html"> 
 <span class="menu-text">Supervision</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./cv.html"> 
-<span class="menu-text">CV</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -136,15 +124,7 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#publications" id="toc-publications" class="nav-link active" data-scroll-target="#publications">Publications</a>
-  <ul class="collapse">
-  <li><a href="#journal-articles" id="toc-journal-articles" class="nav-link" data-scroll-target="#journal-articles">Journal Articles</a></li>
-  <li><a href="#conference-papers" id="toc-conference-papers" class="nav-link" data-scroll-target="#conference-papers">Conference Papers</a></li>
-  <li><a href="#selected-publications" id="toc-selected-publications" class="nav-link" data-scroll-target="#selected-publications">Selected Publications</a>
-  <ul class="collapse">
-  <li><a href="#paper-title" id="toc-paper-title" class="nav-link" data-scroll-target="#paper-title">[Paper Title]</a></li>
-  </ul></li>
-  </ul></li>
+  <li><a href="#selected-publications" id="toc-selected-publications" class="nav-link active" data-scroll-target="#selected-publications">Selected Publications</a></li>
   </ul>
 </nav>
     </div>
@@ -170,39 +150,16 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="publications" class="level1">
-<h1>Publications</h1>
-<p>You can organize this page by publication type or year.</p>
-<section id="journal-articles" class="level2">
-<h2 class="anchored" data-anchor-id="journal-articles">Journal Articles</h2>
-<ol type="1">
-<li>[Full citation]</li>
-<li>[Full citation]</li>
-</ol>
-</section>
-<section id="conference-papers" class="level2">
-<h2 class="anchored" data-anchor-id="conference-papers">Conference Papers</h2>
-<ol type="1">
-<li>[Full citation]</li>
-<li>[Full citation]</li>
-</ol>
-</section>
+<p>Browse my full publication list on <a href="https://scholar.google.com/citations?user=w2mMIo0AAAAJ&amp;hl=en">Google Scholar</a>.</p>
 <section id="selected-publications" class="level2">
 <h2 class="anchored" data-anchor-id="selected-publications">Selected Publications</h2>
-<section id="paper-title" class="level3">
-<h3 class="anchored" data-anchor-id="paper-title">[Paper Title]</h3>
-<p><strong>Authors:</strong> [Authors]<br>
-<strong>Venue:</strong> [Journal / Conference, Year]<br>
-<strong>DOI / Link:</strong> [link]</p>
-<p>[Optional 1–2 sentence summary.]</p>
-<hr>
-<blockquote class="blockquote">
-<p>Tip: later this page can be generated automatically from a BibTeX file.</p>
-</blockquote>
+<ul>
+<li>J. Chandra, T. A. Tamba, and A. Sadiyoko. <a href="https://research.rug.nl/en/publications/switching-stabilizing-controller-design-for-an-inverted-pendulum-/">Switching stabilizing controller design for an inverted pendulum system platform</a>. <em>TELKOMNIKA: Telecommunication, Computing, Electronics and Control</em>, 22(4), 1027–1036, 2024. <a href="https://doi.org/10.12928/TELKOMNIKA.v22i4.25732">DOI</a></li>
+<li>J. Chandra and T. A. Tamba. <a href="https://ieeexplore.ieee.org/abstract/document/11702292">Distributed MPC-Based Coordination Scheme of a Heterogeneous Robot Under Communication Impairments</a>. <a href="https://doi.org/10.1109/ASCC70886.2026.11702292">DOI</a></li>
+<li>J. Chandra, T. A. Tamba, and R. Christian. <a href="https://ieeexplore.ieee.org/abstract/document/10949572">Event-Triggered Moving Block Train Platooning Scheme Under Communication Loss Constraint</a>. <a href="https://doi.org/10.1109/RAAI64504.2024.10949572">DOI</a></li>
+</ul>
 
 
-</section>
-</section>
 </section>
 
 </main> <!-- /main -->
@@ -279,7 +236,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/jonachandra\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

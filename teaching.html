@@ -87,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Jonathan Chandra</span>
+    <span class="navbar-title">Home</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -96,14 +96,6 @@ ul.task-list li input[type="checkbox"] {
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./bio.html"> 
-<span class="menu-text">Bio</span></a>
-  </li>  
   <li class="nav-item">
     <a class="nav-link" href="./research.html"> 
 <span class="menu-text">Research</span></a>
@@ -132,16 +124,13 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#teaching" id="toc-teaching" class="nav-link active" data-scroll-target="#teaching">Teaching</a>
-  <ul class="collapse">
-  <li><a href="#courses-taught" id="toc-courses-taught" class="nav-link" data-scroll-target="#courses-taught">Courses Taught</a>
+  <li><a href="#courses-taught" id="toc-courses-taught" class="nav-link active" data-scroll-target="#courses-taught">Courses Taught</a>
   <ul class="collapse">
   <li><a href="#odd-semester" id="toc-odd-semester" class="nav-link" data-scroll-target="#odd-semester">2026/2027 — Odd Semester</a></li>
   <li><a href="#even-semester" id="toc-even-semester" class="nav-link" data-scroll-target="#even-semester">2025/2026 — Even Semester</a></li>
   <li><a href="#odd-semester-1" id="toc-odd-semester-1" class="nav-link" data-scroll-target="#odd-semester-1">2025/2026 — Odd Semester</a></li>
   </ul></li>
   <li><a href="#teaching-areas" id="toc-teaching-areas" class="nav-link" data-scroll-target="#teaching-areas">Teaching Areas</a></li>
-  </ul></li>
   </ul>
 </nav>
     </div>
@@ -167,8 +156,6 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="teaching" class="level1">
-<h1>Teaching</h1>
 <section id="courses-taught" class="level2">
 <h2 class="anchored" data-anchor-id="courses-taught">Courses Taught</h2>
 <section id="odd-semester" class="level3">
@@ -208,7 +195,6 @@ ul.task-list li input[type="checkbox"] {
 <p>My teaching covers mathematics, control systems, robotics, mechanics, programming, and electromagnetic engineering.</p>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->
@@ -285,7 +271,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/jonachandra\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

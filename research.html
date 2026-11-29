@@ -87,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Jonathan Chandra</span>
+    <span class="navbar-title">Home</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -96,14 +96,6 @@ ul.task-list li input[type="checkbox"] {
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./bio.html"> 
-<span class="menu-text">Bio</span></a>
-  </li>  
   <li class="nav-item">
     <a class="nav-link active" href="./research.html" aria-current="page"> 
 <span class="menu-text">Research</span></a>
@@ -132,9 +124,7 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#research" id="toc-research" class="nav-link active" data-scroll-target="#research">Research</a>
-  <ul class="collapse">
-  <li><a href="#research-interests" id="toc-research-interests" class="nav-link" data-scroll-target="#research-interests">Research Interests</a></li>
+  <li><a href="#research-interests" id="toc-research-interests" class="nav-link active" data-scroll-target="#research-interests">Research Interests</a></li>
   <li><a href="#current-projects" id="toc-current-projects" class="nav-link" data-scroll-target="#current-projects">Current Projects</a>
   <ul class="collapse">
   <li><a href="#project-title-1" id="toc-project-title-1" class="nav-link" data-scroll-target="#project-title-1">[Project Title 1]</a></li>
@@ -145,7 +135,6 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#previous-project-title" id="toc-previous-project-title" class="nav-link" data-scroll-target="#previous-project-title">[Previous Project Title]</a></li>
   </ul></li>
   <li><a href="#research-platforms-tools" id="toc-research-platforms-tools" class="nav-link" data-scroll-target="#research-platforms-tools">Research Platforms / Tools</a></li>
-  </ul></li>
   </ul>
 </nav>
     </div>
@@ -171,16 +160,9 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="research" class="level1">
-<h1>Research</h1>
 <section id="research-interests" class="level2">
 <h2 class="anchored" data-anchor-id="research-interests">Research Interests</h2>
-<ul>
-<li>[Research interest 1]</li>
-<li>[Research interest 2]</li>
-<li>[Research interest 3]</li>
-<li>[Research interest 4]</li>
-</ul>
+<p>My work is grounded in robotics and control systems. My current research interests include multi-agent systems and the use of learning algorithms to design controllers.</p>
 </section>
 <section id="current-projects" class="level2">
 <h2 class="anchored" data-anchor-id="current-projects">Current Projects</h2>
@@ -218,7 +200,6 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->
@@ -295,7 +276,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/jonachandra\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
