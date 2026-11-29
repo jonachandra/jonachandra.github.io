@@ -66,8 +66,8 @@ p {
 
 .academic-home .profile-intro {
   display: grid;
-  grid-template-columns: clamp(6.5rem, 24%, 11rem) minmax(0, 1fr);
-  gap: clamp(1rem, 2vw, 1.75rem);
+  grid-template-columns: clamp(4.5rem, 24%, 11rem) minmax(0, 1fr);
+  gap: clamp(0.75rem, 2vw, 1.75rem);
   align-items: start;
 }
 
@@ -141,15 +141,5 @@ p {
 
   .academic-home .academic-profile {
     grid-template-columns: minmax(0, 1fr);
-  }
-}
-
-@media (max-width: 575px) {
-  .academic-home .profile-intro {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .academic-home .profile-portrait {
-    margin-inline: 0;
   }
 }
