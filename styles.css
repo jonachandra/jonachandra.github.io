@@ -64,6 +64,17 @@ p {
   overflow-wrap: anywhere;
 }
 
+.academic-home .profile-intro {
+  display: grid;
+  grid-template-columns: clamp(6.5rem, 24%, 11rem) minmax(0, 1fr);
+  gap: clamp(1rem, 2vw, 1.75rem);
+  align-items: start;
+}
+
+.academic-home .profile-intro > p {
+  margin: 0;
+}
+
 .academic-home .profile-portrait {
   display: block;
   width: 100%;
@@ -99,7 +110,7 @@ p {
 }
 
 .academic-home .profile-details > section:first-child h2,
-.academic-home .profile-content > section:first-child h2 {
+.academic-home .profile-intro .profile-bio h2 {
   margin-top: 0;
 }
 
@@ -130,5 +141,15 @@ p {
 
   .academic-home .academic-profile {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 575px) {
+  .academic-home .profile-intro {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .academic-home .profile-portrait {
+    margin-inline: 0;
   }
 }
