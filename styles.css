@@ -52,8 +52,6 @@ p {
   gap: clamp(1.75rem, 5vw, 4.5rem);
   align-items: start;
   margin-top: 1.8rem;
-  padding-top: 1.8rem;
-  border-top: 1px solid #d3dfe1;
 }
 
 .academic-home .profile-details {
@@ -98,14 +96,17 @@ p {
   margin-top: 0.45rem;
 }
 
-.academic-home .profile-details > section:first-child h2,
-.academic-home .profile-content > section:first-child h2 {
+.academic-home .profile-details > section:first-child h2 {
   margin-top: 0;
 }
 
 .academic-home .profile-content h2 {
   margin-top: 1.85rem;
   border-color: #d3dfe1;
+}
+
+.academic-home .profile-content h1 + section > h2 {
+  margin-top: 1rem;
 }
 
 .academic-home a {

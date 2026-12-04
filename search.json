@@ -39,28 +39,28 @@
     "href": "research.html#current-projects",
     "title": "Research",
     "section": "Current Projects",
-    "text": "Current Projects\n\n[Project Title 1]\nRole: [Project Lead / Team Member]\nPeriod: [Month Year – Month Year]\nFunding: [Funding source]\n[Short description of the project, objective, method, and your contribution.]\n\n\n[Project Title 2]\nRole: [Role]\nPeriod: [Period]\nFunding: [Funding source]\n[Short project description.]"
+    "text": "Current Projects\n\nDesign of a Motion Control System for a T-Bot Cartesian Robot\n\nDynamic Modeling and Feedback Linearization Control Design of a T-Bot Mechanism\n\nDesign of a Reinforcement Learning-Based Supervisory Controller\nDesign of a Cooperative Control Framework for Heterogeneous Multi-Robot Systems\n\nDistributed MPC-Based Coordination Scheme of a Heterogeneous Robot Under Communication Impairments"
   },
   {
     "objectID": "research.html#previous-projects",
     "href": "research.html#previous-projects",
     "title": "Research",
     "section": "Previous Projects",
-    "text": "Previous Projects\n\n[Previous Project Title]\nRole: [Role]\nPeriod: [Period]\n[Short description.]"
+    "text": "Previous Projects\n\nPath Planning and Motion Control for a Mobile Robot\n\nModel predictive control with safety barrier enforcement for dynamic obstacle avoidance of mobile robots"
   },
   {
     "objectID": "research.html#research-platforms-tools",
     "href": "research.html#research-platforms-tools",
     "title": "Research",
     "section": "Research Platforms / Tools",
-    "text": "Research Platforms / Tools\n\nROS / ROS 2\nPython\nMATLAB\n[Other tools/platforms]"
+    "text": "Research Platforms / Tools\n\nMATLAB\nROS / ROS 2\nPython Based Language"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Jonathan Chandra",
     "section": "",
-    "text": "Lecturer in Electrical Engineering\n\n\n\n\n\nDepartment of Electrical Engineering\nUniversitas Katolik Parahyangan (UNPAR)\nBandung, Indonesia\n\n\n\njonathan.chandra@unpar.ac.id\n\n\n\n\nGoogle Scholar\nUNPAR faculty profile\nLinkedIn\n\n\n\n\n\n\nI am a lecturer in the Department of Electrical Engineering at Universitas Katolik Parahyangan, where I have been affiliated since 2021. My expertise is in robotics and control systems.\nI earned my M.Sc. in Mechanical Engineering on the Smart Factory track at the University of Groningen in 2024 and my B.Eng. in Electrical Engineering with a concentration in Mechatronics at Universitas Katolik Parahyangan in 2020. I previously worked as a research assistant at Wetsus in the Netherlands, where I studied underwater robot localisation and reverse-osmosis membrane damage detection using electrical impedance.\n\n\n\nMy current interests include multi-agent systems and learning-based control, especially how teams of robots coordinate and how learning algorithms can be used to design controllers. I am also interested in cooperative robotics, autonomous systems, path planning, and event-triggered control.\nMore about my research\n\n\n\n\nJ. Chandra, T. A. Tamba, and A. Sadiyoko. Switching stabilizing controller design for an inverted pendulum system platform. TELKOMNIKA: Telecommunication, Computing, Electronics and Control, 22(4), 1027–1036, 2024. DOI\nJ. Chandra and T. A. Tamba. Distributed MPC-Based Coordination Scheme of a Heterogeneous Robot Under Communication Impairments. DOI\nJ. Chandra, T. A. Tamba, and R. Christian. Event-Triggered Moving Block Train Platooning Scheme Under Communication Loss Constraint. DOI\n\n\n\n“Curiosity demands that we ask questions, that we try to put things together and try to understand.”\nRichard Feynman"
+    "text": "Department of Electrical Engineering\nUniversitas Katolik Parahyangan (UNPAR)\nBandung, Indonesia\n\n\n\njonathan.chandra[at]unpar(dot)ac(dot)id\n\n\n\n\nGoogle Scholar\nUNPAR faculty profile\nLinkedIn\n\n\n\n\n\n\n\nI am a lecturer in the Department of Electrical Engineering at Universitas Katolik Parahyangan, where I have been affiliated since 2021. My research are in the field of robotics and control systems.\nI earned my M.Sc. in Mechanical Engineering on the Smart Factory track at the University of Groningen in 2024 and my B.Eng. in Electrical Engineering with a concentration in Mechatronics at Universitas Katolik Parahyangan in 2020. I previously worked as a research assistant at Wetsus in the Netherlands, where I studied underwater robot localisation and reverse-osmosis membrane damage detection using electrical impedance.\n\n\n\nMy current interests include multi-agent systems and learning-based control, especially how teams of robots coordinate and how learning algorithms can be used to design controllers. I am also interested in cooperative robotics, autonomous systems, path planning, and event-triggered control.\nMore about my research\n\n\n\n\nJ. Chandra, T. A. Tamba, and A. Sadiyoko. Switching stabilizing controller design for an inverted pendulum system platform. TELKOMNIKA: Telecommunication, Computing, Electronics and Control, 22(4), 1027–1036, 2024. DOI\nJ. Chandra and T. A. Tamba. Distributed MPC-Based Coordination Scheme of a Heterogeneous Robot Under Communication Impairments. DOI\nJ. Chandra, T. A. Tamba, and R. Christian. Event-Triggered Moving Block Train Platooning Scheme Under Communication Loss Constraint. DOI\n\n\n\n“Curiosity demands that we ask questions, that we try to put things together and try to understand.”\nRichard Feynman"
   },
   {
     "objectID": "index.html#affiliation",
@@ -74,7 +74,7 @@
     "href": "index.html#contact",
     "title": "Jonathan Chandra",
     "section": "",
-    "text": "jonathan.chandra@unpar.ac.id"
+    "text": "jonathan.chandra[at]unpar(dot)ac(dot)id"
   },
   {
     "objectID": "index.html#links",
@@ -88,7 +88,7 @@
     "href": "index.html#about-me",
     "title": "Jonathan Chandra",
     "section": "",
-    "text": "I am a lecturer in the Department of Electrical Engineering at Universitas Katolik Parahyangan, where I have been affiliated since 2021. My expertise is in robotics and control systems.\nI earned my M.Sc. in Mechanical Engineering on the Smart Factory track at the University of Groningen in 2024 and my B.Eng. in Electrical Engineering with a concentration in Mechatronics at Universitas Katolik Parahyangan in 2020. I previously worked as a research assistant at Wetsus in the Netherlands, where I studied underwater robot localisation and reverse-osmosis membrane damage detection using electrical impedance."
+    "text": "I am a lecturer in the Department of Electrical Engineering at Universitas Katolik Parahyangan, where I have been affiliated since 2021. My research are in the field of robotics and control systems.\nI earned my M.Sc. in Mechanical Engineering on the Smart Factory track at the University of Groningen in 2024 and my B.Eng. in Electrical Engineering with a concentration in Mechatronics at Universitas Katolik Parahyangan in 2020. I previously worked as a research assistant at Wetsus in the Netherlands, where I studied underwater robot localisation and reverse-osmosis membrane damage detection using electrical impedance."
   },
   {
     "objectID": "index.html#research-interests",
